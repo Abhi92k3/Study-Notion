@@ -109,8 +109,8 @@ For detailed API documentation and endpoints, refer to the [API Documentation](/
 
 ## Installation
 
-1. Clone the repository: `git clone https://github.com/username/repo.git`
-2. Navigate to the project directory: `cd StudyNotion`
+1. Clone the repository: `git clone https://github.com/Abhi92k3/Study-Notion.git`
+2. Navigate to the project directory: `cd Study-Notion`
 3. Install dependencies: `npm install`
 
 ## Configuration
