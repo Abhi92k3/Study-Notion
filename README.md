@@ -1,5 +1,3 @@
-# Test commit by kashishrajput to force push files to GitHub
-
 # StudyNotion - EdTech Platform
 :rocket: [Link to website][https://studynotion-frontend.vercel.app/]
 
